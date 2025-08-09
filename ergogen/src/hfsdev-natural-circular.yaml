@@ -1,0 +1,340 @@
+meta:
+  author: https://github.com/HFSDev
+  engine: 4.0.2
+  version: 0.1.0
+units:
+  mirror_spacing: 160
+  fkey_spread: 25
+  fkey_splay: -10
+  pinky_rotation: -15
+  pinky_rot_offset: -10
+points:
+  key:
+    width: cx
+    height: cy
+  zones:
+    center:
+      anchor:
+        rotate: pinky_rotation + pinky_rot_offset
+        shift: [107, -42]
+      columns:
+        first:
+          rows:
+            inner_index01:
+            inner_index02:
+            inner_index03:
+        second:
+          key:
+            stagger: 5
+          rows:
+            inner_index01:
+            inner_index02:
+      mirror:
+        shift: mirror_spacing
+    function_keys:
+      anchor:
+        rotate: 0
+        shift: [20, 90]
+      columns:
+        f1:
+        f2:
+          key:
+            spread: fkey_spread
+            splay: fkey_splay
+        f3:
+          key:
+            spread: fkey_spread
+            splay: fkey_splay
+        f4:
+          key:
+            spread: fkey_spread
+            splay: fkey_splay
+        f5:
+          key:
+            spread: fkey_spread
+            splay: fkey_splay
+        f6:
+          key:
+            spread: fkey_spread
+            splay: fkey_splay
+      mirror:
+        shift: mirror_spacing
+    main:
+      anchor:
+        rotate: pinky_rotation
+      columns:
+        tilde_col:
+        q_col:
+          key:
+            stagger: 5
+        w_col:
+          key:
+            splay: pinky_rot_offset
+            stagger: 5
+            spread: 21
+        e_col:
+          key:
+            stagger: 5
+        r_col:
+          key:
+            stagger: -10
+        t_col:
+          key:
+            stagger: -15
+      rows:
+        zxc_row:
+        asd_row:
+        qwe_row:
+        numb_row:
+      mirror:
+        shift: mirror_spacing
+    top_thumb_cluster:
+      anchor:
+        rotate: -5
+        shift: [60, -65]
+      columns:
+        alt_col:
+        space_col:
+          key:
+            spread: 25
+            width: 30
+        fn_col:
+          key:
+            spread: 25
+      mirror:
+        shift: mirror_spacing
+    bot_thumb_cluster:
+      anchor:
+        rotate: -5
+        shift: [90, -88]
+      columns:
+        space_col:
+        fn_col:
+      mirror:
+        shift: mirror_spacingmeta:
+  author: https://github.com/HFSDev
+  engine: 4.0.2
+  version: 0.1.0
+units:
+  mirror_spacing: 160
+  fkey_spread: 25
+  fkey_splay: -10
+  pinky_rotation: -15
+  pinky_rot_offset: -10
+points:
+  key:
+    width: cx
+    height: cy
+  zones:
+    center:
+      anchor:
+        rotate: pinky_rotation + pinky_rot_offset
+        shift: [107, -42]
+      columns:
+        first:
+          rows:
+            inner_index01:
+            inner_index02:
+            inner_index03:
+        second:
+          key:
+            stagger: 5
+          rows:
+            inner_index01:
+            inner_index02:
+      mirror:
+        shift: mirror_spacing
+    function_keys:
+      anchor:
+        rotate: 0
+        shift: [20, 90]
+      columns:
+        f1:
+        f2:
+          key:
+            spread: fkey_spread
+            splay: fkey_splay
+        f3:
+          key:
+            spread: fkey_spread
+            splay: fkey_splay
+        f4:
+          key:
+            spread: fkey_spread
+            splay: fkey_splay
+        f5:
+          key:
+            spread: fkey_spread
+            splay: fkey_splay
+        f6:
+          key:
+            spread: fkey_spread
+            splay: fkey_splay
+      mirror:
+        shift: mirror_spacing
+    main:
+      anchor:
+        rotate: pinky_rotation
+      columns:
+        tilde_col:
+        q_col:
+          key:
+            stagger: 5
+        w_col:
+          key:
+            splay: pinky_rot_offset
+            stagger: 5
+            spread: 21
+        e_col:
+          key:
+            stagger: 5
+        r_col:
+          key:
+            stagger: -10
+        t_col:
+          key:
+            stagger: -15
+      rows:
+        zxc_row:
+        asd_row:
+        qwe_row:
+        numb_row:
+      mirror:
+        shift: mirror_spacing
+    top_thumb_cluster:
+      anchor:
+        rotate: -5
+        shift: [60, -65]
+      columns:
+        alt_col:
+        space_col:
+          key:
+            spread: 25
+            width: 30
+        fn_col:
+          key:
+            spread: 25
+      mirror:
+        shift: mirror_spacing
+    bot_thumb_cluster:
+      anchor:
+        rotate: -5
+        shift: [90, -88]
+      columns:
+        space_col:
+        fn_col:
+      mirror:
+        shift: mirror_spacingmeta:
+  author: https://github.com/HFSDev
+  engine: 4.0.2
+  version: 0.1.0
+units:
+  mirror_spacing: 160
+  fkey_spread: 25
+  fkey_splay: -10
+  pinky_rotation: -15
+  pinky_rot_offset: -10
+points:
+  key:
+    width: cx
+    height: cy
+  zones:
+    center:
+      anchor:
+        rotate: pinky_rotation + pinky_rot_offset
+        shift: [107, -42]
+      columns:
+        first:
+          rows:
+            inner_index01:
+            inner_index02:
+            inner_index03:
+        second:
+          key:
+            stagger: 5
+          rows:
+            inner_index01:
+            inner_index02:
+      mirror:
+        shift: mirror_spacing
+    function_keys:
+      anchor:
+        rotate: 0
+        shift: [20, 90]
+      columns:
+        f1:
+        f2:
+          key:
+            spread: fkey_spread
+            splay: fkey_splay
+        f3:
+          key:
+            spread: fkey_spread
+            splay: fkey_splay
+        f4:
+          key:
+            spread: fkey_spread
+            splay: fkey_splay
+        f5:
+          key:
+            spread: fkey_spread
+            splay: fkey_splay
+        f6:
+          key:
+            spread: fkey_spread
+            splay: fkey_splay
+      mirror:
+        shift: mirror_spacing
+    main:
+      anchor:
+        rotate: pinky_rotation
+      columns:
+        tilde_col:
+        q_col:
+          key:
+            stagger: 5
+        w_col:
+          key:
+            splay: pinky_rot_offset
+            stagger: 5
+            spread: 21
+        e_col:
+          key:
+            stagger: 5
+        r_col:
+          key:
+            stagger: -10
+        t_col:
+          key:
+            stagger: -15
+      rows:
+        zxc_row:
+        asd_row:
+        qwe_row:
+        numb_row:
+      mirror:
+        shift: mirror_spacing
+    top_thumb_cluster:
+      anchor:
+        rotate: -5
+        shift: [60, -65]
+      columns:
+        alt_col:
+        space_col:
+          key:
+            spread: 25
+            width: 30
+        fn_col:
+          key:
+            spread: 25
+      mirror:
+        shift: mirror_spacing
+    bot_thumb_cluster:
+      anchor:
+        rotate: -5
+        shift: [90, -88]
+      columns:
+        space_col:
+        fn_col:
+      mirror:
+        shift: mirror_spacing

@@ -1,6 +1,6 @@
 meta:
   author: https://github.com/HFSDev
-  engine: 4.0.4
+  engine: 4.0.2
   version: 0.0.1
 units:
   cx: 16.5
@@ -19,7 +19,7 @@ points:
           key.splay: -10
           key.stagger: 20
         ecol:
-          key.stagger: 5
+          key.stagger: 15
         rcol:
           key.stagger: 5
         tcol:
@@ -29,14 +29,27 @@ points:
         qwerty:
         asdfg:
         zxcvb:
-    thumbcluster:
+    top_thumbcluster:
       anchor:
         rotate: -20
-        shift: [60, -30]
+        shift: [75, -25,]
       columns:
         alt:
         space:
+          key:
+            spread: 28
+            width: 35
         fn:
-      rows:
-        functions:
+          key.spread: 28
+    bottom_thumbcluster:
+      anchor:
+        rotate: -20
+        shift: [80, -48]
+      columns:
+        fn2:
+          key:
+        fn3:
+          key:
+            width: 35
+            spread: 28
   mirror: 150
